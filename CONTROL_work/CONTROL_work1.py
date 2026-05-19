@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 
 
-#  БАЗОВЫЙ КЛАСС 
+#  БАЗОВЫЙ КЛАСС
 class Hero:
     def __init__(self, name, lvl, hp):
         self.name = name
@@ -77,7 +77,7 @@ class RUSms(SmsService):
         return {"text": "Код: 1234", "phone": phone}
 
 
-#  ИСПОЛЬЗОВАНИЕ
+
 mage1 = MageHero("Merlin", 80, 500, 150)
 mage2 = MageHero("Merlin", 80, 500, 200)
 warrior = WarriorHero("Conan", 50, 900, 20)
