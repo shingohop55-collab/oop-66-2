@@ -81,7 +81,7 @@ def delete_product(id):
     print("Товар удалён")
 
 
-# Проверка работы CRUD
+
 create_table()
 
 create_product("Laptop", 75000, 5)
